@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  
+  <body>
+    <h1>Calculator</h1>
+    <!-- <form action=""> -->
+    Number 1: <input id="num1" type="number" />
+    <br />
+    <br />
+
+    Number 2: <input id="num2" type="number" />
+
+    <br />
+    <br />
+    <input type="submit" value="Add" onclick="add()" />
+    <input type="submit" value="Subtract" onclick="substract()" />
+    <input type="submit" value="Multiply" onclick="multiply()" />
+    <input type="submit" value="Divide" onclick="divide()" />
+
+    <br /><br />
+    <p id="result"></p>
+
+    <script>
+      let result = document.getElementById("result");
+
+      function add() {
+        let num1 = Number(document.getElementById("num1").value);
+        console.log(num1);
+
+        let num2 = Number(document.getElementById("num2").value);
+        console.log(num2);
+
+        let sum = num1 + num2;
+        console.log(sum);
+
+        result.innerText = "Sum: " + sum;
+      }
+
+      function substract() {}
+      function multiply() {}
+      function divide() {}
+    </script>
+    <!-- </form> -->
+     <!-- let num1 = Number(prompt("Enter first number: "))
+let num2 = Number(prompt("Enter second number: "))
+
+let operator = prompt("Choose any one operator (+, -, *, /): ")
+let result;
+
+switch(operator){
+    case "+":
+        result = num1 + num2
+        break;
+    case "-":
+        result = num1 - num2
+        break
+    case "*":
+        result = num1 * num2
+        break
+    case "/":
+        result = (num2 !==0) ? num1 / num2 : "Number must not be 0"
+        break
+    default:
+        result = "Invalid operator. Please choose proper operator."
+}
+
+console.log(result)
+
+
+let i = 1;
+
+for(i; i <= 3; i++){
+    console.log(i, "Hello world")
+}
+
+console.log(i)
+
+-->
+  </body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    .body {
+            background-color: #ffffff;
+            border-radius: 10px;
+            padding: 30px;
+            display: flex;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .input-taker input {
+            display: block;
+            margin: 10px auto;
+            padding: 10px;
+            font-size: 16px;
+            width: 200px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .button-holder input {
+            display: inline-block;
+            margin: 10px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .button-holder input:hover {
+            background-color: #45a049;
+        }
+
+        #result {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-top: 20px;
+        }
+</style>
+
+<body>
+    <div class="body">
+        <div class="topsection">
+        <div class="input-taker">
+     <input id='num1' type="number" placeholder="Enter your first number">
+     <br>
+     <br>
+     <input id="num2" type="number" placeholder="Enter second number">
+    </div>
+    </div>
+    <br>
+    <br>
+    <div class="button-holder">
+        <input value="+" type="submit" onclick="add()" >
+        <input value="difference" type="submit" onclick="sub()">
+        <input value="multiply" type="submit" onclick="multiply()">
+        <input value="divide" type="submit" onclick="divide()">
+
+        <p id ='result'></p>
+    </div>
+
+    </div>
+
+    <script>
+        var result = document.getElementById('result')
+        function add(){
+            var num1 = Number(document.getElementById('num1').value)
+            var num2 = Number(document.getElementById('num2').value)
+
+            var sum = num1 + num2
+            console.log(sum)
+            result.innerText = 'your answerr is :'+ sum.toFixed(2);
+        }
+        var result = document.getElementById('result')
+        function sub(){
+        var num1 = Number(document.getElementById('num1').value)
+        var num2 = Number(document.getElementById('num2').value)
+
+        let diff = num1 - num2
+        result.innerText = 'Your answer is :'+ diff.toFixed(2);
+
+        }
+        var result = document.getElementById('result')
+        function multiply(){
+            var num1 = Number(document.getElementById('num1').value)
+            var num2 = Number(document.getElementById('num2').value)
+
+            let product = num1 * num2
+            result.innerText = 'your answer is :'+ product.toFixed(2);
+        }
+        var result = document.getElementById('result')
+        function divide(){
+            var num1 = Number(document.getElementById('num1').value)
+            var num2 = Number(document.getElementById('num2').value)
+
+            let quotient = num1/num2
+            result.innerText = 'your answer is :'+ quotient.toFixed(2);
+            
+            
+        }
+
+         
+    
+     
+    
+    </script>
+    
+</body>
+</html>
