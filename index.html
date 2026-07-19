@@ -54,16 +54,9 @@
         <div class="topsection">
         <div class="input-taker">
      <input id='num1' type="number" placeholder="Enter your first number">
-     <br>
-     <br>
-     <input id="num2" type="number" placeholder="Enter second number">
-    </div>
-    </div>
-    <br>
-    <br>
-    <div class="button-holder">
-        <input value="+" type="submit" onclick="add()" >
-        <input value="difference" type="submit" onclick="sub()">
+     <br>`
+        <input value="addition" type="submit" onclick="add()" >
+        <input value="Subtraction" type="submit" onclick="sub()">
         <input value="multiply" type="submit" onclick="multiply()">
         <input value="divide" type="submit" onclick="divide()">
 
@@ -97,7 +90,7 @@
             var num2 = Number(document.getElementById('num2').value)
 
             let product = num1 * num2
-            result.innerText = 'your answer is :'+ product.toFixed(2);
+            result.innerText = 'your answer is :'+ product.toFixed(3);
         }
         var result = document.getElementById('result')
         function divide(){
@@ -106,6 +99,7 @@
 
             let quotient = num1/num2
             result.innerText = 'your answer is :'+ quotient.toFixed(2);
+            
             
             
         }

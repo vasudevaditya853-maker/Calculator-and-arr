@@ -1,0 +1,61 @@
+// Math and Date
+
+
+// 1) To generate a random number
+// it generates less than 1 number with 10 digits everytime runned 
+console.log((Math.random()*10000).toFixed(0))
+
+// 2) It simply generates square Roots of the number inside parenthisis
+console.log(Math.sqrt(64))
+// 3) abs stands for absolute numbers; in essence it converts negative integer to
+//  positive integer
+
+console.log(Math.abs(-26351))
+// 4) Ceil is the number also stands for Ceil which converts a decimal
+//  number to next no.; such as even 9.01 is converted to 10
+console.log(Math.ceil(4.0001))
+
+
+// 5) Floor is just opposite of ceil and converts to the base number
+console.log(Math.floor(4.9999))
+
+
+// 6) the following snippet conatains two functions of math obj;
+// * First it is PI which is the value for 3.14
+// / Secondly the pow is there to show indices of the number such as 7 to the power 2
+console.log(Math.PI*Math.pow(7,2))
+
+
+
+
+/ Date
+
+let today = new Date()
+console.log(today)
+
+console.log(today.getFullYear())
+console.log(today.getMonth())
+console.log(today.getDate())
+console.log(today.getDay())
+
+if(today.getDay() == 0){
+    console.log("Sunday")
+}
+
+console.log(today.getHours())
+console.log(today.getMinutes())
+console.log(today.getSeconds())
+
+
+today.setFullYear(2028)
+today.setMonth(11)
+today.setDate(25)
+console.log(today)
+
+
+
+const yesterday = new Date();
+
+yesterday.setDate(yesterday.getDate() - 1);
+
+console.log(yesterday);

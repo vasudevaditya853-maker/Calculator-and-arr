@@ -56,7 +56,15 @@ console.log("Login successful!")
 
 
 
+// calculate the largest number among 3 numbers using function
+also
+// let num = [1,2,3,4,5,6,7,8,9,10];
 
-
+// for(let j = 0; j < num.length; j++){
+//     if(num[j] % 2 == 0){
+//         console.log(num[j]);
+//     }
+// }
+// code this using function 
 
 

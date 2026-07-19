@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #di{
+            /* background-color: aquamarine; */
+            padding: 40px;
+        }
+
+        .change-style{
+            background-color: red;
+            font-size: larger;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <div id="di">
+        Hello, Dear
+    </div>
+
+    <button id="btn" onclick="changeStyle()">Change Style</button>
+
+    <script>
+        let container  = document.getElementById("di")
+
+        let btn = document.getElementById("btn")
+        function changeStyle(){
+            container.setAttribute("class", "change-style")
+        }
+    </script>
+</body>
+</html>

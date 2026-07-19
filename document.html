@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1 class="heading">Hello World</h1>
+
+    <div class="box"> Namste Nepal</div>
+
+    <div class="box">Hello nepal</div>
+    <p>Hello my name is aditya jha </p>
+    <!-- <p>hello namste</p> -->
+     <div id="adbc">
+        hello adn welcome
+     </div>
+     <p id="ptag">I am a p tag</p>
+     
+
+     <div id="imaget">
+        <img id = 'imagg' src="assets/prl.jpg" alt="">
+     </div>
+
+     <div class="btnn">
+        <button id="imagechanger" onclick="change()">Clixk me</button>
+     </div>
+    <script>
+        let header = document.getElementsByClassName('.heading')
+        console.log(header)
+
+        let greeting = document.querySelector('.box')
+        console.log(greeting.draggable)
+
+        let display = document.getElementsByTagName('p')
+        console.log(display.Text)
+
+        let ide = document.getElementById('adbc')
+        console.log(ide.innerText)
+
+
+           let element = document.getElementById("ptag").innerText = "dfasf"
+        console.log(element)
+
+       
+        let click = document.getElementById('imagechanger')
+        function change(){
+             let imagec = document.getElementById('imagg')
+        imagec.src = 'assets/084bdd66f9163670005767066092861d.jpg'
+
+        let attr = element.getAttribute('class')
+        console.log(attr)
+
+        }
+ 
+
+// 
+
+
+    </script>
+        
+
+
+</body>
+</html>
